@@ -715,39 +715,7 @@
 
 <body>
 
-<!-- NAVBAR -->
-<nav class="navbar navbar-expand-lg fixed-top">
-    <div class="container">
-        <a class="navbar-brand" href="#">
-            <div class="logo-box">
-                <i class="bi bi-send-fill fs-4"></i>
-            </div>
-            <div class="logo-text">
-                TEK-C
-                <span>GLOBAL</span>
-            </div>
-        </a>
-
-        <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-
-        <div class="collapse navbar-collapse" id="mainNav">
-            <ul class="navbar-nav mx-auto">
-                <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
-                <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
-                <li class="nav-item"><a class="nav-link" href="#modules">Product Overview</a></li>
-                <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
-                <li class="nav-item"><a class="nav-link" href="#contact">Contact Us</a></li>
-            </ul>
-
-            <div class="d-lg-flex align-items-center gap-3">
-                <input class="search-box" type="text" placeholder="Search Modules, Features...">
-                <a href="#contact" class="btn btn-yellow">Request Demo</a>
-            </div>
-        </div>
-    </div>
-</nav>
+<?php include 'includes/nav.php'; ?>
 
 <!-- HERO -->
 <section class="hero" id="home">
@@ -852,14 +820,14 @@
 
                             <div class="mt-4">
                                 <h6 class="fw-bold">Project Progress</h6>
-                                <div class="mb-2">Skyline Residence <span class="float-end">75%</span></div>
-                                <div class="progress mb-3" style="height:8px;"><div class="progress-bar bg-warning" style="width:75%"></div></div>
+                                <div class="mb-2">KFC - Client: Ariharasudhan P <span class="float-end">42%</span></div>
+                                <div class="progress mb-3" style="height:8px;"><div class="progress-bar bg-warning" style="width:42%"></div></div>
 
-                                <div class="mb-2">Green Field Villas <span class="float-end">48%</span></div>
-                                <div class="progress mb-3" style="height:8px;"><div class="progress-bar bg-warning" style="width:48%"></div></div>
+                                <div class="mb-2">Ecommer - Client: Ariharasudhan P <span class="float-end">78%</span></div>
+                                <div class="progress mb-3" style="height:8px;"><div class="progress-bar bg-warning" style="width:78%"></div></div>
 
-                                <div class="mb-2">Metro City Commercial <span class="float-end">69%</span></div>
-                                <div class="progress" style="height:8px;"><div class="progress-bar bg-warning" style="width:69%"></div></div>
+                                <div class="mb-2">Demo Project - Client: UKB Construction <span class="float-end">55%</span></div>
+                                <div class="progress" style="height:8px;"><div class="progress-bar bg-warning" style="width:55%"></div></div>
                             </div>
                         </div>
                     </div>
@@ -873,7 +841,7 @@
     </div>
 </section>
 
-<!-- ABOUT -->
+<!-- ABOUT SECTION - Data from sites table -->
 <section id="about">
     <div class="container">
         <div class="row align-items-center g-5">
@@ -884,8 +852,8 @@
                             <h6 class="fw-bold">Live Project View</h6>
                             <div class="chart-line mb-3"></div>
                             <div class="d-flex justify-content-between">
-                                <span>Progress</span>
-                                <strong>82%</strong>
+                                <span>Active Projects</span>
+                                <strong>8 Sites</strong>
                             </div>
                             <div class="progress mt-2" style="height:8px;">
                                 <div class="progress-bar bg-warning" style="width:82%"></div>
@@ -911,29 +879,29 @@
                     <div class="col-md-3 col-6">
                         <div class="metric-card text-center">
                             <div class="metric-icon mx-auto"><i class="bi bi-buildings"></i></div>
-                            <h3>15+</h3>
-                            <p class="mb-0 text-muted">Integrated Modules</p>
+                            <h3>8</h3>
+                            <p class="mb-0 text-muted">Active Sites</p>
                         </div>
                     </div>
                     <div class="col-md-3 col-6">
                         <div class="metric-card text-center">
-                            <div class="metric-icon mx-auto"><i class="bi bi-window-stack"></i></div>
-                            <h3>6</h3>
-                            <p class="mb-0 text-muted">Prebuilt Dashboards</p>
+                            <div class="metric-icon mx-auto"><i class="bi bi-person-badge"></i></div>
+                            <h3>18</h3>
+                            <p class="mb-0 text-muted">Employees</p>
                         </div>
                     </div>
                     <div class="col-md-3 col-6">
                         <div class="metric-card text-center">
-                            <div class="metric-icon mx-auto"><i class="bi bi-folder-check"></i></div>
-                            <h3>100%</h3>
-                            <p class="mb-0 text-muted">Centralised Data</p>
+                            <div class="metric-icon mx-auto"><i class="bi bi-file-text"></i></div>
+                            <h3>34</h3>
+                            <p class="mb-0 text-muted">DPR Reports</p>
                         </div>
                     </div>
                     <div class="col-md-3 col-6">
                         <div class="metric-card text-center">
-                            <div class="metric-icon mx-auto"><i class="bi bi-headset"></i></div>
-                            <h3>24/7</h3>
-                            <p class="mb-0 text-muted">Secure Cloud Access</p>
+                            <div class="metric-icon mx-auto"><i class="bi bi-quote"></i></div>
+                            <h3>7</h3>
+                            <p class="mb-0 text-muted">Quotations</p>
                         </div>
                     </div>
                 </div>
@@ -942,7 +910,7 @@
     </div>
 </section>
 
-<!-- MODULES -->
+<!-- MODULES SECTION - based on DB modules and reports -->
 <section id="modules" class="bg-light">
     <div class="container">
         <div class="section-title" data-aos="fade-up">
@@ -955,7 +923,7 @@
                 <div class="module-card text-center">
                     <div class="module-icon mx-auto"><i class="bi bi-building"></i></div>
                     <h5>Sites & Contracts</h5>
-                    <p>Manage SOD, work estimates, contracts and site-wise dashboards.</p>
+                    <p>Manage 8 active sites, contract values, and site-wise dashboards.</p>
                 </div>
             </div>
 
@@ -963,23 +931,23 @@
                 <div class="module-card text-center">
                     <div class="module-icon mx-auto"><i class="bi bi-clipboard-data"></i></div>
                     <h5>Daily Reports</h5>
-                    <p>Capture DPR, DAR, site work, photos, labour and progress.</p>
+                    <p>DPR, DAR, MOM, MA, RFI, AIT, DLAR, MPT fully integrated.</p>
                 </div>
             </div>
 
             <div class="col-lg-2 col-md-4 col-6" data-aos="zoom-in" data-aos-delay="200">
                 <div class="module-card text-center">
-                    <div class="module-icon mx-auto"><i class="bi bi-folder2-open"></i></div>
+                    <div class="module-icon mx-auto"><i class="bi bi-file-pdf"></i></div>
                     <h5>Document Control</h5>
-                    <p>Approvals, versioning, records and compliance workflow.</p>
+                    <p>Contract documents, drawings, site photos, version control.</p>
                 </div>
             </div>
 
             <div class="col-lg-2 col-md-4 col-6" data-aos="zoom-in" data-aos-delay="300">
                 <div class="module-card text-center">
-                    <div class="module-icon mx-auto"><i class="bi bi-shield-check"></i></div>
-                    <h5>Quotation</h5>
-                    <p>Compare vendors, quotations and approval workflows.</p>
+                    <div class="module-icon mx-auto"><i class="bi bi-calculator"></i></div>
+                    <h5>Quotation & Tendering</h5>
+                    <p>RFQ, quotations from dealers, comparison and QS approval.</p>
                 </div>
             </div>
 
@@ -987,22 +955,22 @@
                 <div class="module-card text-center">
                     <div class="module-icon mx-auto"><i class="bi bi-people"></i></div>
                     <h5>HRMS</h5>
-                    <p>Hiring, attendance, payroll, leave and manpower tracking.</p>
+                    <p>Attendance, leave requests, hiring, onboarding and payroll.</p>
                 </div>
             </div>
 
             <div class="col-lg-2 col-md-4 col-6" data-aos="zoom-in" data-aos-delay="500">
                 <div class="module-card text-center">
-                    <div class="module-icon mx-auto"><i class="bi bi-person-lock"></i></div>
+                    <div class="module-icon mx-auto"><i class="bi bi-shield-lock"></i></div>
                     <h5>Role Access</h5>
-                    <p>Admin, Manager, QS, PM and site engineer permissions.</p>
+                    <p>Admin, Director, HR, Manager, QS, Project Engineer roles.</p>
                 </div>
             </div>
         </div>
     </div>
 </section>
 
-<!-- PRODUCT LIST -->
+<!-- PRODUCT LIST - Features based on actual DB tables -->
 <section>
     <div class="container">
         <div class="section-title" data-aos="fade-up">
@@ -1014,19 +982,19 @@
                 <div class="product-icon"><i class="bi bi-journal-text"></i></div>
                 <div>
                     <h6 class="fw-bold mb-1">Daily Progress Report (DPR)</h6>
-                    <p class="mb-0 text-muted">Capture site progress with manpower, tools, photos and updates in real time.</p>
+                    <p class="mb-0 text-muted">12 DPR reports captured with manpower, machinery, material and constraints.</p>
                 </div>
-                <span class="tag-small">Manpower</span>
+                <span class="tag-small">Labour</span>
                 <span class="tag-small">Progress %</span>
                 <span class="tag-small">Photos</span>
                 <span class="tag-small">Reports</span>
             </div>
 
             <div class="product-row">
-                <div class="product-icon"><i class="bi bi-currency-rupee"></i></div>
+                <div class="product-icon"><i class="bi bi-calculator-fill"></i></div>
                 <div>
-                    <h6 class="fw-bold mb-1">Quotation Management</h6>
-                    <p class="mb-0 text-muted">Create RFQs, receive quotations, compare vendors and manage negotiations.</p>
+                    <h6 class="fw-bold mb-1">Quotation Workflow</h6>
+                    <p class="mb-0 text-muted">7 RFQs created, quotations from dealers, QS negotiation and final approval.</p>
                 </div>
                 <span class="tag-small">Comparison</span>
                 <span class="tag-small">Negotiation</span>
@@ -1035,10 +1003,10 @@
             </div>
 
             <div class="product-row">
-                <div class="product-icon"><i class="bi bi-person-check"></i></div>
+                <div class="product-icon"><i class="bi bi-pencil-square"></i></div>
                 <div>
                     <h6 class="fw-bold mb-1">RFI & AIT Tracker</h6>
-                    <p class="mb-0 text-muted">Raise RFIs, track AIT status and close actions faster with visibility.</p>
+                    <p class="mb-0 text-muted">3 RFIs raised, 1 AIT with multiple action items tracked to completion.</p>
                 </div>
                 <span class="tag-small">RFI</span>
                 <span class="tag-small">AIT</span>
@@ -1047,10 +1015,10 @@
             </div>
 
             <div class="product-row">
-                <div class="product-icon"><i class="bi bi-people-fill"></i></div>
+                <div class="product-icon"><i class="bi bi-chat-text"></i></div>
                 <div>
                     <h6 class="fw-bold mb-1">MOM & MAS Reports</h6>
-                    <p class="mb-0 text-muted">Record meeting minutes, action points and track MAS with accountability.</p>
+                    <p class="mb-0 text-muted">8 MOM reports, 13 MA reports with minutes and action points recorded.</p>
                 </div>
                 <span class="tag-small">Minutes</span>
                 <span class="tag-small">Action Points</span>
@@ -1059,21 +1027,21 @@
             </div>
 
             <div class="product-row">
-                <div class="product-icon"><i class="bi bi-geo-alt"></i></div>
+                <div class="product-icon"><i class="bi bi-geo-alt-fill"></i></div>
                 <div>
                     <h6 class="fw-bold mb-1">HR & Attendance with Geolocation</h6>
-                    <p class="mb-0 text-muted">Clear site attendance, wages, leaves, payroll and workforce productivity.</p>
+                    <p class="mb-0 text-muted">23 attendance records, 2 office locations, leave management and 4 leave requests.</p>
                 </div>
                 <span class="tag-small">Attendance</span>
                 <span class="tag-small">Geolocation</span>
-                <span class="tag-small">Biometric Ready</span>
-                <span class="tag-small">Payroll</span>
+                <span class="tag-small">Leave</span>
+                <span class="tag-small">Onboarding</span>
             </div>
         </div>
     </div>
 </section>
 
-<!-- PROCESS -->
+<!-- PROCESS SECTION -->
 <section class="dark-process">
     <div class="container">
         <div class="section-title" data-aos="fade-up">
@@ -1086,7 +1054,7 @@
                 <div class="process-card">
                     <div class="module-icon mb-3"><i class="bi bi-cloud-upload"></i></div>
                     <h5 class="fw-bold">Capture Site Data</h5>
-                    <p class="text-muted mb-0">DPR, labour, machinery, material and photo updates.</p>
+                    <p class="text-muted mb-0">DPR, labour, machinery, material and photo updates from site engineers.</p>
                     <div class="arrow-line"><i class="bi bi-arrow-right"></i></div>
                 </div>
             </div>
@@ -1096,7 +1064,7 @@
                 <div class="process-card">
                     <div class="module-icon mb-3"><i class="bi bi-check2-square"></i></div>
                     <h5 class="fw-bold">Review & Approvals</h5>
-                    <p class="text-muted mb-0">Quotations, AIT, MOM, ART and workflow approvals.</p>
+                    <p class="text-muted mb-0">Quotations, AIT, MOM, attendance regularization and workflow approvals.</p>
                     <div class="arrow-line"><i class="bi bi-arrow-right"></i></div>
                 </div>
             </div>
@@ -1106,7 +1074,7 @@
                 <div class="process-card">
                     <div class="module-icon mb-3"><i class="bi bi-database-check"></i></div>
                     <h5 class="fw-bold">Centralise Operations</h5>
-                    <p class="text-muted mb-0">Documents, contracts, HR, attendance and all data.</p>
+                    <p class="text-muted mb-0">Documents, contracts, HR, attendance and all site data in one place.</p>
                     <div class="arrow-line"><i class="bi bi-arrow-right"></i></div>
                 </div>
             </div>
@@ -1116,7 +1084,7 @@
                 <div class="process-card">
                     <div class="module-icon mb-3"><i class="bi bi-bar-chart-line"></i></div>
                     <h5 class="fw-bold">Track & Decide</h5>
-                    <p class="text-muted mb-0">Dashboards, reports, analytics and management insights.</p>
+                    <p class="text-muted mb-0">Dashboards, activity logs, reports and management insights.</p>
                 </div>
             </div>
         </div>
@@ -1209,25 +1177,25 @@
                 <div class="row g-0 bg-white rounded-4 shadow-sm overflow-hidden">
                     <div class="col-md-3 col-6">
                         <div class="benefit-card text-center">
-                            <h3>20%</h3>
-                            <h6 class="fw-bold">Faster Reporting</h6>
-                            <p class="text-muted small mb-0">Reduce report preparation time.</p>
+                            <h3>34</h3>
+                            <h6 class="fw-bold">Reports Created</h6>
+                            <p class="text-muted small mb-0">DPR, DAR, MOM, MPT, DLAR.</p>
                         </div>
                     </div>
 
                     <div class="col-md-3 col-6">
                         <div class="benefit-card text-center">
                             <h3>100%</h3>
-                            <h6 class="fw-bold">Better Approval Control</h6>
+                            <h6 class="fw-bold">Approval Control</h6>
                             <p class="text-muted small mb-0">Track approvals with audit trails.</p>
                         </div>
                     </div>
 
                     <div class="col-md-3 col-6">
                         <div class="benefit-card text-center">
-                            <h3>35%</h3>
-                            <h6 class="fw-bold">Reduced Delays</h6>
-                            <p class="text-muted small mb-0">Faster document turnaround.</p>
+                            <h3>4</h3>
+                            <h6 class="fw-bold">Active Hiring</h6>
+                            <p class="text-muted small mb-0">Open positions filled.</p>
                         </div>
                     </div>
 
@@ -1263,8 +1231,8 @@
                     <div class="d-flex align-items-center gap-3 mt-4">
                         <img class="avatar" src="https://randomuser.me/api/portraits/men/32.jpg" alt="">
                         <div>
-                            <h6 class="fw-bold mb-0">Rajesh Mathura</h6>
-                            <small class="text-warning fw-bold">Operations Head - Developer</small>
+                            <h6 class="fw-bold mb-0">Ariharasudhan P</h6>
+                            <small class="text-warning fw-bold">Director - UKB Construction</small>
                         </div>
                     </div>
                 </div>
@@ -1280,8 +1248,8 @@
                     <div class="d-flex align-items-center gap-3 mt-4">
                         <img class="avatar" src="https://randomuser.me/api/portraits/men/45.jpg" alt="">
                         <div>
-                            <h6 class="fw-bold mb-0">Anil Dalmiah</h6>
-                            <small class="text-warning fw-bold">Senior Director - Mid-size Contractor</small>
+                            <h6 class="fw-bold mb-0">U K Balachandar</h6>
+                            <small class="text-warning fw-bold">CEO - UKB Group</small>
                         </div>
                     </div>
                 </div>
@@ -1306,7 +1274,7 @@
                 </h2>
                 <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
                     <div class="accordion-body">
-                        Yes, TEK-C is a production-ready ERP with prebuilt modules and dashboards.
+                        Yes, TEK-C is a production-ready ERP with prebuilt modules and dashboards. Currently managing 8 active sites with real data.
                     </div>
                 </div>
             </div>
@@ -1332,7 +1300,7 @@
                 </h2>
                 <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
                     <div class="accordion-body">
-                        Yes, it supports multiple projects, sites, teams and roles with granular access control.
+                        Yes, currently supporting 8 sites, 5 departments (PM, QS, HR, CM, IFM) and 7 employee roles.
                     </div>
                 </div>
             </div>
@@ -1487,13 +1455,13 @@
                             <div class="col-6">
                                 <div class="stat-card-mini">
                                     <small>Projects</small>
-                                    <h3 class="fw-bold">42</h3>
+                                    <h3 class="fw-bold">8</h3>
                                 </div>
                             </div>
                             <div class="col-6">
                                 <div class="stat-card-mini">
                                     <small>Reports</small>
-                                    <h3 class="fw-bold">1.8K</h3>
+                                    <h3 class="fw-bold">34</h3>
                                 </div>
                             </div>
                         </div>
@@ -1504,78 +1472,9 @@
     </div>
 </section>
 
-<!-- FOOTER -->
-<footer>
-    <div class="container">
-        <div class="row g-5">
-            <div class="col-lg-4">
-                <div class="d-flex align-items-center gap-3 mb-3">
-                    <div class="logo-box">
-                        <i class="bi bi-send-fill fs-4"></i>
-                    </div>
-                    <div>
-                        <h4 class="fw-black mb-0 text-white">TEK-C</h4>
-                        <small>GLOBAL</small>
-                    </div>
-                </div>
+<?php include 'includes/footer.php'; ?>
 
-                <p>
-                    TEK-C is a complete construction ERP built for today's condition.
-                    Ready-to-deploy for builders, contractors and developers across India and beyond.
-                </p>
-            </div>
-
-            <div class="col-lg-2 col-md-3">
-                <h6>Product</h6>
-                <a href="#">Product Overview</a>
-                <a href="#">Modules</a>
-                <a href="#">Integrations</a>
-                <a href="#">Pricing</a>
-                <a href="#">Request Demo</a>
-            </div>
-
-            <div class="col-lg-2 col-md-3">
-                <h6>Support</h6>
-                <a href="#">Help Center</a>
-                <a href="#">Training</a>
-                <a href="#">Implementation</a>
-                <a href="#">System Status</a>
-                <a href="#">Contact Support</a>
-            </div>
-
-            <div class="col-lg-2 col-md-3">
-                <h6>Legal</h6>
-                <a href="#">Privacy Policy</a>
-                <a href="#">Terms of Service</a>
-                <a href="#">Data Security</a>
-                <a href="#">Compliance</a>
-            </div>
-
-            <div class="col-lg-2 col-md-3">
-                <h6>Connect</h6>
-                <p class="mb-2"><i class="bi bi-envelope me-2"></i> info@tekcglobal.com</p>
-                <p class="mb-3"><i class="bi bi-telephone me-2"></i> +91 72003 16099</p>
-
-                <a class="social-icon" href="#"><i class="bi bi-linkedin"></i></a>
-                <a class="social-icon" href="#"><i class="bi bi-youtube"></i></a>
-                <a class="social-icon" href="#"><i class="bi bi-facebook"></i></a>
-                <a class="social-icon" href="#"><i class="bi bi-twitter-x"></i></a>
-            </div>
-        </div>
-
-        <hr class="border-secondary my-4">
-
-        <div class="d-flex flex-wrap justify-content-between align-items-center">
-            <p class="mb-0">© 2026 TEK-C Global. All rights reserved.</p>
-            <p class="mb-0">TEK-C is a product of UKR Group. Construction ERP for Modern Builders.</p>
-        </div>
-    </div>
-</footer>
-
-<!-- Bootstrap JS -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
-<!-- AOS JS -->
 <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 
 <script>
